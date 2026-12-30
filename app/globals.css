@@ -11,15 +11,15 @@
   --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: Amiri, "Noto Naskh Arabic", serif;
 }
-body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); }
+body { background: linear-gradient(180deg,#F7FCFB 0%,var(--color-paper) 40%,#E7F3F1 100%); min-height:100vh; color: var(--color-ink); font-family: var(--font-sans); }
 html[dir="rtl"] body { font-family: "Noto Sans Arabic", var(--font-sans); }
 :focus-visible { outline: 2px solid var(--color-teal); outline-offset: 2px; }
 .inp { width:100%; border:1px solid #B7CAD3; background:#fff; border-radius:.75rem; padding:.7rem .9rem; outline:none; }
 .inp:focus { border-color: var(--color-teal); }
-.btn { background: var(--color-teal); color:#fff; border-radius:.75rem; padding:.7rem 1.1rem; font-weight:600; }
+.btn { background: var(--color-teal); color:#fff; border-radius:.75rem; padding:.7rem 1.1rem; font-weight:600; transition:background .15s ease; }
 .btn:hover { background: var(--color-teal-dark); }
 .btn2 { border:1px solid #B7CAD3; border-radius:.75rem; padding:.4rem .8rem; font-size:.85rem; background:#fff; }
-.card { background:#fff; border-radius:1rem; padding:1.25rem; border:1px solid var(--color-line); }
+.card { background:#fff; border-radius:1rem; padding:1.25rem; border:1px solid var(--color-line); box-shadow:0 8px 24px rgba(18,53,91,.06); }
 
 .check-c { stroke-dasharray: 151; stroke-dashoffset: 151; animation: draw .6s ease-out forwards; }
 .check-p { stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw .35s .5s ease-out forwards; }

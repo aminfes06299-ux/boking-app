@@ -8,8 +8,23 @@ import SiteHeader from '@/components/SiteHeader';
 import type { Metadata, Viewport } from 'next';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://boking-app-coach-el-morabit.vercel.app'),
   title: { default: 'Coach El Morabit · Espace de réservation', template: '%s · Coach El Morabit' },
   description: 'Réservez vos séances et retrouvez vos ressources dans votre espace personnel.',
+  openGraph: {
+    title: 'Coach El Morabit · Espace de réservation',
+    description: 'Réservez vos séances et retrouvez vos ressources dans votre espace personnel.',
+    siteName: 'Coach El Morabit',
+    locale: 'fr_FR',
+    type: 'website',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Coach El Morabit' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Coach El Morabit · Espace de réservation',
+    description: 'Réservez vos séances et retrouvez vos ressources dans votre espace personnel.',
+    images: ['/og-image.jpg'],
+  },
   robots: { index: false, follow: false },
   appleWebApp: { capable: true, title: 'Coach El Morabit', statusBarStyle: 'default' },
 };
